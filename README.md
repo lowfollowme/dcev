@@ -1,4 +1,4 @@
-# oneFace
+# openresearch
 
 The __AppImage__ format is a format for packaging applications in a way that allows them to
 run on a variety of different target systems (base operating systems, distributions) without further modification. 
